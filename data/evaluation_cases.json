@@ -1,0 +1,26 @@
+[
+  {
+    "question": "Where are document embeddings stored?",
+    "expected_filename": "rag_evaluation.txt",
+    "expected_keywords": ["ChromaDB", "vectors"],
+    "expect_fallback": false
+  },
+  {
+    "question": "Which application runs the language model locally?",
+    "expected_filename": "rag_evaluation.txt",
+    "expected_keywords": ["LM Studio"],
+    "expect_fallback": false
+  },
+  {
+    "question": "How are documents divided into smaller passages?",
+    "expected_filename": "rag_evaluation.txt",
+    "expected_keywords": ["chunking", "overlapping"],
+    "expect_fallback": false
+  },
+  {
+    "question": "What medicine should be used to treat malaria?",
+    "expected_filename": null,
+    "expected_keywords": [],
+    "expect_fallback": true
+  }
+]

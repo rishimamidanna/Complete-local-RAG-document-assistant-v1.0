@@ -1,0 +1,7 @@
+Retrieval-Augmented Generation combines document retrieval with language model generation.
+
+The system first loads documents and divides them into smaller overlapping chunks.
+
+The chunks are converted into embeddings and stored in a vector database.
+
+When a user asks a question, semantic search retrieves the most relevant chunks.

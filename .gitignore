@@ -1,0 +1,7 @@
+# Python caching and environments
+__pycache__/
+.venv/
+.pytest_cache/
+
+# Local model weight cache
+models/

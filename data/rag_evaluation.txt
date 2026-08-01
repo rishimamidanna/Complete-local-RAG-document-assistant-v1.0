@@ -1,0 +1,7 @@
+Retrieval-Augmented Generation retrieves relevant document chunks before asking a language model to generate an answer.
+
+ChromaDB stores document embeddings as numerical vectors and performs semantic similarity search.
+
+LM Studio runs the language model locally through an OpenAI-compatible API server.
+
+Recursive character chunking divides documents into smaller overlapping passages.
